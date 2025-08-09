@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon Product Scraper</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Amazon Product Scraper</h1>
+      <p>Digite uma palavra-chave para buscar produtos na Amazon</p>
+    </header>
+
+    <main>
+      <div class="search-container">
+        <input 
+          type="text" 
+          id="keyword" 
+          placeholder="Digite uma palavra-chave (ex: smartphone, notebook, fones de ouvido)" 
+          aria-label="Palavra-chave para busca"
+        >
+        <button id="search-btn">Buscar Produtos</button>
+      </div>
+
+      <div class="loading-container" id="loading">
+        <div class="spinner"></div>
+        <p>Buscando produtos...</p>
+      </div>
+
+      <div class="error-container" id="error">
+        <p>Ocorreu um erro ao buscar os produtos. Por favor, tente novamente.</p>
+      </div>
+
+      <div class="results-container" id="results">
+        <h2>Resultados da Busca</h2>
+        <div class="products-grid" id="products-container">
+          <!-- Os produtos serão inseridos aqui dinamicamente -->
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>Desenvolvido com Bun, Express, Axios e JSDOM</p>
+    </footer>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
